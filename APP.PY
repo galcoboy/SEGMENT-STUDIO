@@ -83,7 +83,7 @@ with st.sidebar:
     api_key = st.text_input("Groq API Key (אופציונלי)", type="password", help="נדרש עבור שמות הקבוצות האוטומטיים")
     st.info("אם לא תזין מפתח, המערכת תעבוד במצב דמה.")
     st.markdown("---")
-    st.write("נוצר על ידי: [השם שלך]")
+    st.write("נוצר על ידי: [גל כהן]")
 
 # שלב 1: העלאת קובץ [cite: 15]
 st.subheader("1️⃣ העלאת נתונים")
